@@ -13,11 +13,12 @@ The keypad software will run on any architecture that wxWidgets runs on, althoug
 | 2     | Python and modules installed |
 | 3     | Keypad software installed    |
 
+## Step 1 - Base Raspberian installation
 
-[Raspbian download site](https://www.raspberrypi.org/downloads/raspbian/)
+### Obtain the media
+You will need to download the zip file of the Raspbian Buster with desktop image from the [Raspbian download site](https://www.raspberrypi.org/downloads/raspbian/).
 
-| Parameter | Version |
-| --- | --- |
-| Image | Raspbian Buster with desktop |
-| Version | February 2020 |
+_Note: These steps were tested with the February 2020 image._
+
+
 
