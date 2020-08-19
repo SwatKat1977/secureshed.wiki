@@ -21,13 +21,25 @@ The keypad software will run on any architecture that wxWidgets runs on, althoug
 ## Step 1 - Base Raspberian installation
 
 ### Obtain the media
-You will need to download the zip file of the Raspbian Buster with desktop image from the [Raspbian download site](https://www.raspberrypi.org/downloads/raspbian/).
+You will need to download the compressed image file of Raspberry Pi OS (32-bit) with desktop (not one with recommended software) from the [Raspbian download site](https://www.raspberrypi.org/downloads/raspbian/).
 
-_Note: These steps were tested with the February 2020 image._
+_Note: These steps were tested with the April 2020 image._
 
 ### Burning the media
-You will need to extract and burn the image on the microSD card, using whatever tool you are comfortable using. 
+* Extract the compressed image.
+* Using Raspberry Pi Imager found [here](https://www.raspberrypi.org/downloads/) burn the image to the MicroSD card.
+* Mount the MicroSD card into the computer/laptop and add a blank file called ssh to the boot partition.
 
+### Perform installation
+* Mount MicroSD card into Raspberry Pi and turn it on.
+* Use default values for the installation, making sure you make a note of the password you use for user 'pi'.
 
+#### Touchscreen Driver
+The keypad requires touchscreen drivers to be installed, this is done using the following commands:
+* git clone https://github.com/Elecrow-keen/Elecrow-LCD5.git
+* cd Elecrow-LCD5/
+* chmod u+x Elecrow-LCD5
+* sudo ./Elecrow-LCD5
 
+The Raspberry Pi will be rebooted.  After it has rebooted, you should be able to use the touchscreen.
 
