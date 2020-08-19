@@ -47,5 +47,10 @@ The Raspberry Pi will be rebooted.  After it has rebooted, you should be able to
 
 ### wxPython
 
+### The rest
+- Twisted: pip3 install twisted
+- Jsonschema: pip3 install jsonschema
+- service_identity: pip3 install service_identity
+
 ## Step 3 - Keypad Software Installation
 TBD
