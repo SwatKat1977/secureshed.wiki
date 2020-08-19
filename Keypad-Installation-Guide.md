@@ -14,11 +14,11 @@ The keypad software will run on any architecture that wxWidgets runs on, althoug
 
 | Step  | Result                       |
 | :---: | ---                          |
-| 1     | Base Raspberian installed    |
-| 2     | Python and modules installed |
-| 3     | Keypad software installed    |
+| 1     | Base Raspberian Installation |
+| 2     | Python Modules Installation  |
+| 3     | Keypad Software Installation |
 
-## Step 1 - Base Raspberian installation
+## Step 1 - Base Raspberian Installation
 
 ### Obtain the media
 You will need to download the compressed image file of Raspberry Pi OS (32-bit) with desktop (not one with recommended software) from the [Raspbian download site](https://www.raspberrypi.org/downloads/raspbian/).
@@ -43,3 +43,9 @@ The keypad requires touchscreen drivers to be installed, this is done using the 
 
 The Raspberry Pi will be rebooted.  After it has rebooted, you should be able to use the touchscreen.
 
+## Step 2 - Python Modules Installation
+
+### wxPython
+
+## Step 3 - Keypad Software Installation
+TBD
