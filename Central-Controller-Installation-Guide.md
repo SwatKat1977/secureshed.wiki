@@ -5,6 +5,7 @@ sudo apt-get install git
 
 sudo apt-get install sqlite3
 
+sudo apt-get install python3-rpi.gpio
 sudo apt-get install python3-pip
 
 sudo pip3 install flask
